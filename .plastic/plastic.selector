@@ -1,0 +1,4 @@
+repository "SharpShooter/SharpShooter@13469638369572@cloud"
+  path "/"
+    br "/main"
+    co "/main"
