@@ -3,14 +3,13 @@ using UnityEngine;
 public class EnemyHealth : MonoBehaviour
 {
     [SerializeField] int health = 3;
-
-    /// <summary>
-    /// Update is called every frame, if the MonoBehaviour is enabled.
-    /// </summary>
+    [SerializeField] GameObject explosionFX;
+    [SerializeField] Vector3 explosionOffset;
     void Update()
     {
         if(health <= 0)
         {
+            Instantiate(explosionFX,transform.position + explosionOffset,Quaternion.identity);
             Destroy(gameObject);
         }
     }
