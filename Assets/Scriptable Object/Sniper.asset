@@ -12,5 +12,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 61033846c9fa194449a2a794a711b084, type: 3}
   m_Name: Sniper
   m_EditorClassIdentifier: Assembly-CSharp::WeaponSO
+  weaponPrefab: {fileID: 6529161075248362214, guid: 654409caa2c68c64f83d6f3a14029253, type: 3}
   damage: 10
-  rateOfFire: 1
+  rateOfFire: 2
