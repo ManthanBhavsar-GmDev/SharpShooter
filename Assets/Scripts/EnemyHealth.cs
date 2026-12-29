@@ -9,13 +9,18 @@ public class EnemyHealth : MonoBehaviour
     {
         if(health <= 0)
         {
-            Instantiate(explosionFX,transform.position + explosionOffset,Quaternion.identity);
-            Destroy(gameObject);
+            SelfDestroy();
         }
     }
 
     public void TakeDamage(int damage)
     {
         health -= damage;
+    }
+
+    public void SelfDestroy()
+    {
+        Instantiate(explosionFX,transform.position + explosionOffset,Quaternion.identity);
+        Destroy(gameObject);
     }
 }

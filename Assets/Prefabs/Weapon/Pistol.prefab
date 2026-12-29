@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 138597412068381663}
   - component: {fileID: 6238747463024944475}
   - component: {fileID: 782198472698517234}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Muzzle FX
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4847,7 +4847,7 @@ GameObject:
   m_Component:
   - component: {fileID: 141338360841822643}
   - component: {fileID: 4578374342029695135}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Pistol
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4885,6 +4885,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Weapon
   hitFx: {fileID: 5419567537087265619, guid: bbd1196e01311604fb8660f973c57642, type: 3}
   muzzleFx: {fileID: 6238747463024944475}
+  layerMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
 --- !u!1 &4693992186676840936
 GameObject:
   m_ObjectHideFlags: 0
@@ -4894,7 +4897,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5987459776695088556}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Model
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4928,7 +4931,7 @@ GameObject:
   - component: {fileID: 3308498349685703036}
   - component: {fileID: 4536573286832462292}
   - component: {fileID: 2853013788384519427}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Pistol_02_Blue_Team
   m_TagString: Untagged
   m_Icon: {fileID: 0}

@@ -9,7 +9,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6199261556086805877}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Model
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -43,7 +43,7 @@ GameObject:
   - component: {fileID: 3535991622161427733}
   - component: {fileID: 7769467407155290330}
   - component: {fileID: 7110025084045620129}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Muzzle FX
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4879,7 +4879,7 @@ GameObject:
   m_Component:
   - component: {fileID: 8455138597072657505}
   - component: {fileID: 502636953063788766}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Sniper
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4917,6 +4917,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Weapon
   hitFx: {fileID: 5419567537087265619, guid: bbd1196e01311604fb8660f973c57642, type: 3}
   muzzleFx: {fileID: 7769467407155290330}
+  layerMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
 --- !u!1001 &5188293270765784407
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -4968,6 +4971,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 860f35edef6dcfe40b58b14593dfeafb, type: 3}
       propertyPath: m_Name
       value: Sniper_01_Blue
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 860f35edef6dcfe40b58b14593dfeafb, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

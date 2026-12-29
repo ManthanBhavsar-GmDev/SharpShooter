@@ -14,4 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WeaponSO
   weaponPrefab: {fileID: 3508589568234782212, guid: b33b930464c6e7044b736003f5b25042, type: 3}
   damage: 3
+  magazineSize: 60
   rateOfFire: 1
+  zoomFOV: 0
+  canZoom: 0
