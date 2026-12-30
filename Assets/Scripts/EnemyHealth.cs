@@ -20,6 +20,7 @@ public class EnemyHealth : MonoBehaviour
 
     public void SelfDestroy()
     {
+        // Destroying Thing
         Instantiate(explosionFX,transform.position + explosionOffset,Quaternion.identity);
         Destroy(gameObject);
     }

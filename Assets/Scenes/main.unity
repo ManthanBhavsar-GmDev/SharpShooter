@@ -57265,7 +57265,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: -0.000061035156, y: 0}
+  m_AnchoredPosition: {x: -0.00012207031, y: 0}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0, y: 0}
 --- !u!43 &190395759
@@ -594704,6 +594704,7 @@ GameObject:
   - component: {fileID: 8910550359546635744}
   - component: {fileID: 2657448434899290106}
   - component: {fileID: 7864102972829788607}
+  - component: {fileID: 8910550359546635745}
   m_Layer: 8
   m_Name: PlayerCapsule
   m_TagString: Player
@@ -598313,6 +598314,19 @@ MonoBehaviour:
     m_Bits: 0
   canPush: 0
   strength: 1.1
+--- !u!114 &8910550359546635745
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3136589042455804863}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9caa59b3423fd614eb2ff2d88a92457e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerHealth
+  health: 10
 --- !u!1 &9032085592097619769
 GameObject:
   m_ObjectHideFlags: 0
